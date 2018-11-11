@@ -1,6 +1,6 @@
 Welcome to the AI-Driven_Adventure_Game wiki!
 
-Right now the project has barely began taking shape. However, a few plans are in mind for it which will be described here meanwhile.
+In this file you will only find the foundation which I've developed to create an AI-driven RPG game through Java. The reason why I'm using Java is only for educational purposes since I'm currently taking a Java course in my University (KTH). AI-capabilities can still be implemented using Java and the intent is merely to explore algorithms and try them out while reading about public solutions and implementations. Due to the foundation being completed and the AI-algorithms beginning its testing-phase, the rest of the development will be held private.
 
 AI-usage:
 
